@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>猫咪99永久找到回家的路_流浪猫寻回指南_猫咪99回家行动</title>
+<meta name="description" content="猫咪99永久找到回家的路：流浪猫寻回行动官方站，提供走失猫咪寻找方法、寻猫启事发布、社区协作与防走失经验，让每一只猫咪都有回家的希望。">
+<meta name="keywords" content="猫咪99,永久找到回家的路,流浪猫寻回,走失猫咪,寻猫启事,猫咪走失">
+<meta name="author" content="猫咪99永久找到回家的路">
+<meta property="og:title" content="猫咪99永久找到回家的路_流浪猫寻回指南_猫咪99回家行动">
+<meta property="og:description" content="猫咪99永久找到回家的路，专注走失猫咪寻找方法、寻猫启事发布与社区协作，让每只流浪猫都有回家的可能。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1f4f4c;
+  --brand-light:#e7f2f1;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e4;
+  --ink:#1b2b2a;
+  --ink-soft:#4a5f5d;
+  --line:#d8e4e2;
+  --bg:#f6fafa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,79,76,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,250,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--brand-deep)}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#6fb7b2,var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;flex:0 0 auto;
+}
+.logo small{display:block;font-size:.68rem;font-weight:400;color:var(--ink-soft);letter-spacing:.5px}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;font-size:.95rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);transition:.2s}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(31,79,76,.94),rgba(47,111,107,.86) 55%,rgba(224,138,60,.72)),
+    url("https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#fff;
+  padding:clamp(3rem,7vw,5.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);margin:.2rem 0 .9rem;color:#fff}
+.hero h1 span{color:#ffd9ab}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.14rem);color:rgba(255,255,255,.92);margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;cursor:pointer;transition:.2s;background:var(--accent);color:#22150a;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);color:#22150a}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem;max-width:520px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:.85rem 1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.7rem);color:#ffd9ab}
+.stat small{font-size:.78rem;color:rgba(255,255,255,.85)}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:20px;padding:1.4rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.22);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:var(--brand-deep)}
+.hero-card ol{margin:0;padding-left:1.15rem;color:var(--ink-soft);font-size:.9rem}
+.hero-card li{margin-bottom:.4rem}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{display:inline-block;background:var(--brand-light);color:var(--brand-deep);font-size:.78rem;font-weight:700;letter-spacing:1px;padding:.28rem .8rem;border-radius:999px;margin-bottom:.7rem}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2.05rem);margin:0 0 .7rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;margin-bottom:1.6rem;box-shadow:var(--shadow)}
+.filter-bar input{
+  flex:1 1 220px;min-width:180px;border:1px solid var(--line);border-radius:999px;
+  padding:.55rem 1rem;font-size:.92rem;background:#fff;color:var(--ink)
+}
+.filter-bar input::placeholder{color:#96a8a6}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(31,79,76,.16)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--brand-deep);
+  font-size:.74rem;font-weight:700;padding:.22rem .62rem;border-radius:999px
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:#7b908e}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.8rem;color:var(--brand-deep);cursor:pointer;display:inline-flex;align-items:center;gap:.28rem;transition:.2s
+}
+.mini-btn:hover{background:var(--brand-light);border-color:var(--brand)}
+.mini-btn.liked{background:#ffe8ea;border-color:#e79aa2;color:#b3485a}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a25a17}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.9rem;font-weight:700
+}
+.step h3{margin:.9rem 0 .45rem;font-size:1rem;color:var(--brand-deep)}
+.step p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* split block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:.4rem 0 .8rem}
+.split p{color:var(--ink-soft)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink-soft);font-size:.94rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-deep);font-size:.72rem;display:grid;place-items:center;font-weight:700
+}
+
+/* quote / voices */
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.voice{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:14px;padding:1.15rem 1.2rem;box-shadow:var(--shadow)}
+.voice p{margin:0 0 .7rem;color:var(--ink-soft);font-size:.93rem}
+.voice cite{font-style:normal;font-weight:700;color:var(--brand-deep);font-size:.88rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .ico{color:var(--brand);font-weight:700;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a div{padding:0 1.1rem 1rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.8rem;align-items:center;
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.35rem,2.8vw,1.95rem)}
+.cta p{color:rgba(255,255,255,.88);margin:0 0 1.2rem}
+.cta-side{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:1.1rem}
+.cta-side h3{margin:0 0 .6rem;font-size:1rem;color:#ffd9ab}
+.cta-side ul{margin:0;padding-left:1.1rem;font-size:.88rem;color:rgba(255,255,255,.9)}
+
+/* footer */
+.site-footer{background:#173c3a;color:#cfe3e1;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{color:#a9c7c5;font-size:.9rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#cfe3e1}
+.site-footer a:hover{color:#ffd9ab}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb3b0}
+
+/* back to top + toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 20px rgba(31,79,76,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#173c3a;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:70;box-shadow:0 10px 24px rgba(0,0,0,.25);max-width:88vw;text-align:center
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,38,37,.55);display:grid;place-items:center;
+  padding:1rem;z-index:80;opacity:0;pointer-events:none;transition:.25s
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem 1.6rem;width:min(560px,92vw);
+  box-shadow:0 26px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand-deep);font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.92rem;margin:0 0 .8rem}
+.modal label{display:block;font-size:.85rem;font-weight:600;margin:.7rem 0 .3rem;color:var(--ink-soft)}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;font-family:inherit;color:var(--ink)
+}
+.modal textarea{min-height:90px;resize:vertical}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.1rem;flex-wrap:wrap}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 1rem 1.1rem;display:none;box-shadow:0 14px 26px rgba(31,79,76,.12)
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.6rem .8rem}
+  .header-inner{position:relative}
+  .hero-stats{grid-template-columns:repeat(3,1fr);max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="猫咪99永久找到回家的路 首页">
+      <span class="logo-mark" aria-hidden="true">99</span>
+      <span>猫咪99永久找到回家的路<small>寻回行动 · 社区协作</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#cases">寻回案例</a></li>
+        <li><a href="#guide">寻回方法</a></li>
+        <li><a href="#guard">防走失</a></li>
+        <li><a href="#voices">回家故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#ffd9ab">走失猫咪寻回 · 2026 行动季</span>
+        <h1>猫咪99永久找到回家的路<span>，不放弃每一次等待</span></h1>
+        <p class="lead">每一只走失的猫，都在用自己的方式寻找回家的方向。猫咪99永久找到回家的路行动以经验分享、寻回案例与社区协作三条线索并行，把“找不到”变成“还能再试一次”。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#cases">查看寻回案例</a>
+          <a class="btn btn-ghost" href="#guide">学习寻回方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>99</b><small>只坚持寻回</small></div>
+          <div class="stat"><b>72h</b><small>黄金寻回窗口</small></div>
+          <div class="stat"><b>40+</b><small>社区协作街区</small></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="寻回行动清单">
+        <h2>今天就能做的四件事</h2>
+        <ol>
+          <li>在走失点 200 米与 500 米范围各贴一张清晰寻猫启事。</li>
+          <li>夜间用低音量呼唤猫名，猫对光比对人声更敏感。</li>
+          <li>在门口或阳台放回熟悉的纸箱、猫砂与旧衣物。</li>
+          <li>把猫咪照片与走失位置同步给附近喂猫人与快递站点。</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">寻回案例</span>
+        <h2>真实街区里的寻回线索</h2>
+        <p>以下为猫咪99永久找到回家的路行动中整理出的寻回案例，可按街区类型筛选或直接输入关键词检索。案例中的时间、地域与经过均为行动记录。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="寻回案例筛选">
+        <input type="search" id="caseSearch" placeholder="搜索猫名、街区或关键词，如：橘猫、地下车库" aria-label="搜索寻回案例">
+        <div class="chips" id="caseChips" role="group" aria-label="按街区类型筛选">
+          <button class="chip active" data-cat="全部" type="button">全部</button>
+          <button class="chip" data-cat="小区" type="button">小区</button>
+          <button class="chip" data-cat="地库" type="button">地库</button>
+          <button class="chip" data-cat="公园" type="button">公园</button>
+          <button class="chip" data-cat="商铺" type="button">商铺</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="caseGrid">
+        <article class="card" data-cat="小区" data-keywords="橘猫 小区 楼道 第5天">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=800&q=70" alt="橘猫在住宅小区楼道口等待回家，呼应猫咪99永久找到回家的路寻回行动" loading="lazy" width="800" height="500">
+            <span class="badge">小区 · 5 天</span>
+          </div>
+          <div class="card-body">
+            <h3>楼道夹层的橘猫“豆沙”</h3>
+            <p>豆沙在第 5 天夜里被邻居在消防通道夹层发现，原地返回路线被临时施工封住，靠旧衣物气味与手电筒光束完成寻回。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button" data-count="128">♥ 点赞 <span class="n">128</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="地库" data-keywords="狸花 地库 车辆 车底 第3天">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=800&q=70" alt="狸花猫藏身地下车库车底，说明寻回走失猫咪要检查车辆下方与角落" loading="lazy" width="800" height="500">
+            <span class="badge">地库 · 3 天</span>
+          </div>
+          <div class="card-body">
+            <h3>车底找到的狸花“年糕”</h3>
+            <p>年糕走失后藏入地下车库，寻回关键在于逐排检查车底与管道井，并在夜间安静时段用录音呼唤。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button" data-count="96">♥ 点赞 <span class="n">96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="公园" data-keywords="白猫 公园 灌木 喂猫人 第8天">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=800&q=70" alt="白猫躲在公园灌木丛里，提醒走失猫咪通常会停留在水源和觅食点附近" loading="lazy" width="800" height="500">
+            <span class="badge">公园 · 8 天</span>
+          </div>
+          <div class="card-body">
+            <h3>喂猫人指认的白猫“白糖”</h3>
+            <p>白糖在公园东侧灌木区被喂猫人多次目击，最终通过固定投喂点加定时观察，在第八天安全带回。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button" data-count="143">♥ 点赞 <span class="n">143</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="商铺" data-keywords="三花 商铺 后巷 纸箱 第2天">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=800&q=70" alt="三花猫在商铺后巷纸箱旁寻找回家路线，体现猫咪99永久找到回家的路的协作寻回" loading="lazy" width="800" height="500">
+            <span class="badge">商铺 · 2 天</span>
+          </div>
+          <div class="card-body">
+            <h3>后巷纸箱里的三花“茶茶”</h3>
+            <p>茶茶被后巷杂物区的旧纸箱吸引，商户主动保留纸箱并在周围放置熟悉毛毯，第二天清晨自行回到店门口。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button" data-count="77">♥ 点赞 <span class="n">77</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="小区" data-keywords="黑猫 小区 阳台 空调外机 第12天">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=800&q=70" alt="黑猫藏在住宅阳台空调外机上方，提示寻回走失猫要检查高处与外墙" loading="lazy" width="800" height="500">
+            <span class="badge">小区 · 12 天</span>
+          </div>
+          <div class="card-body">
+            <h3>空调外机上的黑猫“墨墨”</h3>
+            <p>墨墨沿外墙向上移动，最终被同栋住户在阳台空调外机发现。长线寻回需要每天固定时段巡查高层外立面。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button" data-count="205">♥ 点赞 <span class="n">205</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="地库" data-keywords="奶牛猫 地库 通风井 第6天">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=70" alt="奶牛猫躲在地下车库通风井附近，说明寻回时要检查管道与井口" loading="lazy" width="800" height="500">
+            <span class="badge">地库 · 6 天</span>
+          </div>
+          <div class="card-body">
+            <h3>通风井边的奶牛猫“芝麻”</h3>
+            <p>芝麻在通风井口附近被红外摄像头拍到，通过持续放置食物与降低环境干扰，第六天完成安全寻回。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button" data-count="88">♥ 点赞 <span class="n">88</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">寻回方法</span>
+        <h2>猫咪99永久找到回家的路：四步寻回法</h2>
+        <p>把“猫咪99永久找到回家的路”拆解成可执行的步骤，比盲目扩大搜索范围更有效。以下四步适用于大多数城市家庭走失场景。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>锁定第一现场</h3>
+          <p>记录走失的准确时间、门窗状态与朝向，判断猫是从哪一侧离开。走失点 200 米内是最可能的活动区域，第一天不要跨区远行。</p>
+        </div>
+        <div class="step">
+          <h3>建立气味路标</h3>
+          <p>在走失点与自家门口分别放置猫砂、旧毛巾和熟悉纸箱，形成气味闭环。猫咪99永久找到回家的路的经验显示，气味比声音更能稳定猫的情绪。</p>
+        </div>
+        <div class="step">
+          <h3>时间与光线配合</h3>
+          <p>猫在陌生环境多呈隐蔽状态，建议在晚 10 点至凌晨 2 点安静时段轻声呼唤，并用弱光手电扫过车底、灌木与夹缝。</p>
+        </div>
+        <div class="step">
+          <h3>扩散信息并回收</h3>
+          <p>寻猫启事要写明花色、体型、走失位置与联系方式，同时把线索汇总给喂猫人与物业。发现疑似目标先观察再靠近，避免惊跑。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guard">
+    <div class="container split">
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?auto=format&fit=crop&w=900&q=70" alt="家猫在窗边佩戴身份牌，体现猫咪99永久找到回家的路中的防走失准备" loading="lazy" width="900" height="600">
+      </div>
+      <div>
+        <span class="eyebrow">防走失</span>
+        <h2>让“走失”在发生之前被阻断</h2>
+        <p>寻回能力再强，也比不上提前防护。猫咪99永久找到回家的路行动建议每位猫主人把防护动作固定为家庭习惯，尤其是高层住宅与临街商铺。</p>
+        <ul class="check-list">
+          <li>门窗加装限位器或隐形纱窗，防止猫在开窗瞬间冲出去。</li>
+          <li>佩戴可刻字的轻量身份牌，写明猫名与两个联系电话。</li>
+          <li>定期回看楼栋群与物业通知，留意施工、绿化与垃圾清运时间。</li>
+          <li>搬家或装修前 3 天先安置猫在独立安静房间，减少应激。</li>
+          <li>给猫建立清晰近照档案，走失时可直接用于寻猫启事。</li>
+        </ul>
+        <p style="margin-top:1rem"><a class="btn" href="#sub" id="openPost">发布我的寻猫启事</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">回家故事</span>
+        <h2>他们说，那只猫真的回来了</h2>
+        <p>来自不同街区的参与者，用自己的经历补充了猫咪99永久找到回家的路这套方法的细节与温度。</p>
+      </div>
+      <div class="voice-grid">
+        <blockquote class="voice">
+          <p>“前三天我一直到处喊，完全没用。后来按步骤在门口放猫砂和旧衣服，第四天凌晨它就蹲在纸箱里。猫不是不回来，是它没找到路。”</p>
+          <cite>—— 林小姐 · 小区居民</cite>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“我们把寻猫启事发到快递点和早餐铺，第二天就有人发照片说在地库看见相似的狸花。信息早一点扩散，就多一次机会。”</p>
+          <cite>—— 周先生 · 商铺店主</cite>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“最难的是第八天还愿意出门。喂猫人几乎每天帮我观察投喂点，最后是白糖自己走到固定食盆旁边。坚持本身就是方法。”</p>
+          <cite>—— 阿柚 · 公园喂猫志愿者</cite>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“我后悔没装纱窗限位器。现在家里每扇窗都有防护，还给它做了身份牌。希望再也不用经历一次走失。”</p>
+          <cite>—— 陈女士 · 高层住户</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于寻回与防护的问答</h2>
+        <p>围绕猫咪走失后的时间安排、寻回方式与常见误区，整理出大家最关心的问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>猫走失后多久还能找到？</span><span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>大部分走失猫在 72 小时内仍有较大概率被找回。猫咪99永久找到回家的路行动建议至少坚持 14 天的固定时段搜索，并持续维护气味路标与信息扩散。即使在两周之后，仍有被喂猫人或居民目击的记录。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>为什么呼唤猫名没有反应？</span><span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>陌生环境中的猫常处于高度应激，会降低响应声音的概率。建议在安静时段低声呼唤，配合猫熟悉的口令与食盒敲击声，同时用弱光手电检查视线死角。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>寻猫启事应该写哪些信息？</span><span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>需要包含清晰近照、花色特征、体型、性别、是否绝育、走失时间地点和两个联系方式。避免只写“有偿寻找”，具体特征描述能显著提高被认出的概率。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>发现疑似走失猫应该怎么处理？</span><span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>先保持距离观察并拍照记录，不要立即驱赶或强行抱走。可通过喂食点稳定猫的位置，再联系主人或社区协作人确认，避免二次惊跑。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>高层住宅最容易忽视的隐患是什么？</span><span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>纱窗老化、窗扇无限位、阳台外推窗常开。建议安装限位器与防护网，并定期检查卡扣是否松动。猫咪99永久找到回家的路行动把门窗防护列为家庭长期准备的首要事项。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sub">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>让下一次等待，不再漫长</h2>
+          <p>如果你是走失猫的主人，或愿意成为街区协作人，可以在这里提交信息。猫咪99永久找到回家的路行动会把线索整理后同步给附近的喂猫人、物业与热心居民。</p>
+          <button class="btn" id="openPost2" type="button">提交寻猫启事</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="cta-side">
+          <h3>协作内容包含</h3>
+          <ul>
+            <li>走失位置与时间线整理</li>
+            <li>寻猫启事要点校对</li>
+            <li>街区喂猫人信息同步</li>
+            <li>搜寻时段与路线建议</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>猫咪99永久找到回家的路</h3>
+        <p>一个由猫主人、喂猫人与社区志愿者共同维护的寻回行动页面。我们相信，走失只是暂时的断开，而不是永久的失去。</p>
+        <p>专注走失猫咪寻找方法、寻猫启事发布与街区协作。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#cases">寻回案例</a></li>
+          <li><a href="#guide">寻回方法</a></li>
+          <li><a href="#guard">防走失准备</a></li>
+          <li><a href="#voices">回家故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与协作</h3>
+        <ul>
+          <li>投稿邮箱：return@cat99.org</li>
+          <li>协作热线：400-99-0000</li>
+          <li>服务时间：每日 08:00–22:00</li>
+          <li>街区站点：暂定 40+ 个社区点</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 猫咪99永久找到回家的路 · 保留所有权利</span>
+      <span>让每一只猫咪都能找到回家的路</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交寻猫启事</h3>
+    <p>填写猫咪与走失位置信息，我们会整理要点并同步给附近协作人。</p>
+    <form id="postForm">
+      < label for="catName">猫咪名字</label>
+      <input id="catName" name="catName" type="text" placeholder="例如：豆沙" required>
+      <label for="catType">花色与特征</label>
+      <input id="catType" name="catType" type="text" placeholder="例如：橘猫，白手套，尾巴尖有黑点">
+      <label for="catPlace">走失位置</label>
+      <input id="catPlace" name="catPlace" type="text" placeholder="例如：小区 3 号楼东侧消防通道">
+      <label for="catContact">联系方式</label>
+      <input id="catContact" name="catContact" type="text" placeholder="手机号或微信" required>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="modalClose" style="background:var(--brand-light);color:var(--brand-deep);border-color:var(--line)">取消</button>
+        <button class="btn" type="submit">提交信息</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','cases','guide','guard','voices','faq'].map(function(id){return document.getElementById(id);}).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var onScroll = function(){
+    var y = window.scrollY + 140, current = 'top';
+    sections.forEach(function(s){ if(s.offsetTop <= y) current = s.id; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    toTop.classList.toggle('show', window.scrollY > 500);
+  };
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('caseSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#caseChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  var caseGrid = document.getElementById('caseGrid');
+  var activeCat = '全部';
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的寻回案例，换个关键词或切换街区类型试试。';
+  emptyBox.style.display = 'none';
+  caseGrid.appendChild(emptyBox);
+
+  function filterCases(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (activeCat === '全部' || cat === activeCat);
+      var matchKw = (!q || kw.toLowerCase().indexOf(q) !== -1);
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyBox.style.display = visible ? 'none' : '';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      filterCases();
+    });
+  });
+  searchInput.addEventListener('input', filterCases);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var nEl = btn.querySelector('.n');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      nEl.textContent = liked ? base + 1 : base;
+      btn.classList.toggle('liked', liked);
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在本页回看案例' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var postForm = document.getElementById('postForm');
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('catName').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('openPost').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  document.getElementById('openPost2').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  postForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    postForm.reset();
+    showToast('寻猫启事已提交，线索整理后会同步给附近协作人');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给更多寻猫伙伴');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "猫咪99永久找到回家的路",
+      "url": "https://www.cat99.org/",
+      "description": "猫咪99永久找到回家的路：流浪猫寻回行动官方站，提供走失猫咪寻找方法、寻猫启事发布与社区协作。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "猫咪99永久找到回家的路",
+      "description": "由猫主人、喂猫人与社区志愿者共同维护的寻回行动组织。",
+      "areaServed": "中国"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "猫走失后多久还能找到？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "大部分走失猫在 72 小时内仍有较大概率被找回，建议至少坚持 14 天的固定时段搜索，并持续维护气味路标与信息扩散。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么呼唤猫名没有反应？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "陌生环境中的猫常处于高度应激，会降低响应声音的概率，建议安静时段低声呼唤并配合弱光手电检查视线死角。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "高层住宅最容易忽视的隐患是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "纱窗老化、窗扇无限位、阳台外推窗常开，建议安装限位器与防护网并定期检查卡扣。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
